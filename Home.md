@@ -1,1 +1,1 @@
-Welcome to the dragonos wiki!
+Welcome to the Dragon OS wiki!
